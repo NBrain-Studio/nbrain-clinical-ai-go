@@ -1,0 +1,34 @@
+cff-version: 1.2.0
+message: "If you use nbrain-clinical-ai-go in research or production systems, please cite it as below."
+type: software
+title: "nbrain-clinical-ai-go: Zero-Dependency Go SDK for DICOM Scrubbing, Cephalometrics & MENA FHIR"
+abstract: "Zero-dependency Go 1.22 SDK for DICOM Part-10 HIPAA Safe Harbor header de-identification, IEEE-754 float64 cephalometric landmark analysis (MedCore CephTrace), Saudi NPHIES FHIR R4, and UAE NABIDH/Malaffi Emirates ID validation."
+version: "1.0.0"
+date-released: "2026-12-06"
+license: MIT
+repository-code: "https://github.com/NBrain-Studio/nbrain-clinical-ai-go"
+url: "https://nbra.in/"
+authors:
+  - family-names: "Badr El-Din"
+    given-names: "Nadeem Mohamed"
+    orcid: "https://orcid.org/0009-0005-5836-2631"
+    affiliation: "NBrain AI Research Lab (nbra.in) & Helwan International Technological University (HITU)"
+    website: "https://nadeembadr.com/about/"
+keywords:
+  - "go"
+  - "dicom"
+  - "cephalometrics"
+  - "nphies"
+  - "nabidh"
+  - "fhir"
+  - "medical-ai"
+  - "nbrain"
+  - "nadeem-badr"
+references:
+  - type: article
+    title: "Production-Grade Saudi ZATCA Phase 2 TLV E-Invoicing and Model Context Protocol (MCP) Architecture"
+    doi: "10.5281/zenodo.24876434"
+    authors:
+      - family-names: "Badr El-Din"
+        given-names: "Nadeem Mohamed"
+        orcid: "https://orcid.org/0009-0005-5836-2631"

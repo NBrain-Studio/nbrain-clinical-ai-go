@@ -1,0 +1,68 @@
+{
+  "@context": "https://w3id.org/codemeta/3.0",
+  "@type": "SoftwareSourceCode",
+  "identifier": "github:NBrain-Studio/nbrain-clinical-ai-go",
+  "name": "nbrain-clinical-ai-go: Zero-Dependency Go SDK for DICOM Scrubbing, Cephalometrics & MENA FHIR",
+  "codeRepository": "https://github.com/NBrain-Studio/nbrain-clinical-ai-go",
+  "url": "https://nbra.in/",
+  "version": "1.0.0",
+  "dateCreated": "2026-12-06",
+  "datePublished": "2026-12-06",
+  "dateModified": "2026-12-06",
+  "license": "https://spdx.org/licenses/MIT",
+  "description": "Zero-dependency Go 1.22 SDK for DICOM Part-10 HIPAA Safe Harbor header de-identification, IEEE-754 float64 cephalometric landmark analysis (MedCore CephTrace), Saudi NPHIES FHIR R4, and UAE NABIDH/Malaffi Emirates ID validation.",
+  "programmingLanguage": [
+    "Go"
+  ],
+  "keywords": [
+    "go",
+    "dicom",
+    "cephalometrics",
+    "nphies",
+    "nabidh",
+    "fhir",
+    "medical-ai",
+    "nbrain",
+    "nadeem-badr"
+  ],
+  "author": [
+    {
+      "@type": "Person",
+      "@id": "https://orcid.org/0009-0005-5836-2631",
+      "givenName": "Nadeem Mohamed",
+      "familyName": "Badr El-Din",
+      "alternateName": [
+        "Eng. Nadeem Badr",
+        "Nadeem Badr",
+        "م. نديم محمد بدر الدين"
+      ],
+      "url": "https://nadeembadr.com/about/",
+      "sameAs": [
+        "https://orcid.org/0009-0005-5836-2631",
+        "https://scholar.google.com/citations?user=syoapysAAAAJ",
+        "https://nadeembadr.com/"
+      ],
+      "affiliation": {
+        "@type": "Organization",
+        "name": "NBrain",
+        "url": "https://nbra.in/"
+      }
+    }
+  ],
+  "publisher": {
+    "@type": "Organization",
+    "name": "NBrain",
+    "url": "https://nbra.in/",
+    "sameAs": [
+      "https://github.com/NBrain-Studio",
+      "https://nbra.in/"
+    ]
+  },
+  "referencePublication": [
+    {
+      "@type": "ScholarlyArticle",
+      "identifier": "https://doi.org/10.5281/zenodo.24876434",
+      "name": "Saudi ZATCA Phase 2 & Model Context Protocol (MCP) Reference Architecture"
+    }
+  ]
+}
