@@ -75,7 +75,7 @@ func TestMENAHealthIdentifiersAndNPHIES(t *testing.T) {
 	if err := ValidateSaudiNationalID("1000000008"); err != nil {
 		t.Fatalf("valid Saudi ID failed: %v", err)
 	}
-	if err := ValidateEmiratesID("784-1998-1234567-6"); err != nil {
+	if err := ValidateEmiratesID("784-1998-1234567-8"); err != nil {
 		t.Fatalf("valid Emirates ID failed: %v", err)
 	}
 	fhir := []byte(`{"resourceType":"Bundle","type":"message","entry":[{"resource":{"resourceType":"MessageHeader"}},{"resource":{"resourceType":"Claim"}}]}`)
